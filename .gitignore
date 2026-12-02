@@ -1,0 +1,67 @@
+# =============================================================================
+# MEM_mmopt_public
+# =============================================================================
+
+# R / RStudio local state
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# OS / cache / temp
+.DS_Store
+Thumbs.db
+.cache/
+*_cache/
+*_files/
+.claude/
+
+# ---------------------------------------------------------------------------
+# Private / patient-level data
+# ---------------------------------------------------------------------------
+Pmetrics/private/raw/
+Pmetrics/private/derived/
+Pmetrics/src/
+
+# Pmetrics fit output
+Pmetrics/Runs/
+
+# Generated intermediate MMopt results
+Pmetrics/generated/
+
+# R binary data objects (belt-and-suspenders; primarily covered by Pmetrics/Runs/)
+*.Rdata
+*.rdata
+
+# ---------------------------------------------------------------------------
+# Generated manuscript output
+# ---------------------------------------------------------------------------
+Manuscript/Figures/
+Manuscript/Tables/
+
+# ---------------------------------------------------------------------------
+# Generic data/output files
+# ---------------------------------------------------------------------------
+*.xlsx
+*.xls
+*.doc
+*.docx
+*.pdf
+*.html
+*.svg
+*.tif
+*.tiff
+*.png
+
+# CSVs are normally data, except the synthetic public MMopt template.
+*.csv
+!Pmetrics/Sim/opt3.csv
+# --- local-only (phase 0) ---
+_quarantine/
+_local/
+*.zip
+Rplots.pdf
+
+Pmetrics/private/adjudication/
+Manuscript/
